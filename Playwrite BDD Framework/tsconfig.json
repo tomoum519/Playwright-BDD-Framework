@@ -1,0 +1,63 @@
+{
+  "compilerOptions": {
+    // ============================================
+    // Target & Module Settings
+    // ============================================
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2022", "DOM"],
+
+    // ============================================
+    // Strict Type Checking (Catches bugs early)
+    // ============================================
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "noImplicitThis": true,
+
+    // ============================================
+    // Additional Checks
+    // ============================================
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+
+    // ============================================
+    // Path Aliases (Cleaner imports)
+    // ============================================
+    "baseUrl": ".",
+    "paths": {
+      "@pages/*": ["e2e/pages/*"],
+      "@steps/*": ["e2e/steps/*"],
+      "@fixtures/*": ["e2e/fixtures/*"],
+      "@utils/*": ["e2e/utils/*"],
+      "@config/*": ["e2e/config/*"],
+      "@hooks/*": ["e2e/hooks/*"]
+    },
+
+    // ============================================
+    // Module Interop
+    // ============================================
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+
+    // ============================================
+    // Other Settings
+    // ============================================
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "sourceMap": true
+  },
+  "include": [
+    "e2e/**/*.ts",
+    "playwright.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".features-gen"
+  ]
+}
